@@ -1,5 +1,5 @@
-Hi there 👋
 
+<h2 align="center">Hi there 👋</h2>
 <h1 align="center">I'm Abhishek</h1>
 <h3 align="center">A passionate Software Engineer from India with Experience in Functional Automation Testing of high volume forex trading platform.</h3>
 
@@ -7,7 +7,7 @@ Hi there 👋
 
 - 🔭 I’m currently working on **AI for Automation Testing**
 
-- 🌱 I’m currently learning **Java, Spring/Spring Boot, Python, AI and ML & Automation Testing**
+- 🌱 I’m currently learning **Java, Spring/Spring Boot, Python, AI & ML, Automation Testing, Selenium, API Testing using Postman**
 
 - 📫 How to reach me **abhishek.joshi4801@gmail.com**
 
